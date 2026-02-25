@@ -1,0 +1,15 @@
+id: ec91ed89-5fc2-44f9-94bf-f7c1708eb576
+type: database
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    67f1cbf0-d419-4987-a5b2-818edeca099e:
+      x: 252
+      y: 674
+    bbd66ef5-6200-47d6-a755-6994c7ffd9a6:
+      x: 983.5
+      y: 125.5
+name: NewDatabase
+provider: sqlserver
+description: SQL Database

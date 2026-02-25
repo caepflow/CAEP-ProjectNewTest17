@@ -1,0 +1,24 @@
+id: f8124c94-79a5-46dc-b978-b03397337f50
+type: gateway
+interactions:
+- targetId: bbd66ef5-6200-47d6-a755-6994c7ffd9a6
+  type: service
+  level: container
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    67f1cbf0-d419-4987-a5b2-818edeca099e:
+      x: 126
+      y: 125.5
+    bbd66ef5-6200-47d6-a755-6994c7ffd9a6:
+      x: 1235.5
+      y: 125.5
+    af897111-a4a6-4fcc-9316-57e272b5ad02:
+      x: 390.5
+      y: 124.5
+port: 10000
+proxy: traefik
+name: NewGateway
+description: Envoy gateway
+prefix: app
